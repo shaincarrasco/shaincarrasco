@@ -24,6 +24,7 @@ BANNER = ROOT / "assets" / "banner.svg"
 MARKERS = {
     "banner": ("<!-- banner:start -->", "<!-- banner:end -->"),
     "work": ("<!-- work:start -->", "<!-- work:end -->"),
+    "polymarket": ("<!-- polymarket:start -->", "<!-- polymarket:end -->"),
 }
 
 
@@ -58,6 +59,24 @@ def render_work(feed: dict) -> str:
             extra.append(f'[code]({w["code"]})')
         rows.append(f'| {" · ".join([name, *extra])} | {cell(w["line"])} |')
     return "\n".join(rows)
+
+
+def render_polymarket(pm: dict) -> str:
+    """One line of public Polymarket US stats, linked to the profile and the site's chart."""
+    from datetime import datetime
+
+    bits = [f"**[@{pm['username']}]({pm['url']}) on Polymarket US**"]
+    if pm.get("pnl"):
+        bits.append(f"{pm['pnl']} all-time")
+    if pm.get("volume"):
+        bits.append(f"{pm['volume']} traded")
+    if pm.get("week"):
+        bits.append(f"{pm['week']} in the last 7 days")
+    if pm.get("openPositions") is not None:
+        n = pm["openPositions"]
+        bits.append(f"{n} open position{'' if n == 1 else 's'}")
+    day = datetime.fromisoformat(pm["asOf"].replace("Z", "+00:00")).strftime("%b %-d, %Y")
+    return " · ".join(bits) + f". [Chart]({pm['page']}), updated {day}."
 
 
 def replace_block(text: str, key: str, body: str) -> str:
@@ -100,6 +119,8 @@ def main() -> int:
     text = README.read_text()
     text = replace_block(text, "banner", render_banner(feed))
     text = replace_block(text, "work", render_work(feed))
+    if feed.get("polymarket") and MARKERS["polymarket"][0] in text:
+        text = replace_block(text, "polymarket", render_polymarket(feed["polymarket"]))
     README.write_text(text)
     BANNER.parent.mkdir(parents=True, exist_ok=True)
     BANNER.write_bytes(svg)

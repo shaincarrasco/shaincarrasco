@@ -27,9 +27,12 @@ class SyncSiteTest(unittest.TestCase):
         readme = (self.work / "README.md").read_text()
         for w in feed["work"]:
             self.assertIn(f'**[{w["title"]}]({w["href"]})**', readme)
-        self.assertIn("[code](https://github.com/shaincarrasco/D1-Basketball-Analytics)", readme)
+        self.assertIn("[code](https://github.com/shaincarrasco/Sports-Analytics)", readme)
         self.assertIn(f'alt="{feed["name"]}. {feed["tagline"]}"', readme)
         self.assertEqual((self.work / "assets/banner.svg").read_bytes(), (ROOT / "tests/site/banner.svg").read_bytes())
+        pm = feed["polymarket"]
+        self.assertIn(f'**[@chic]({pm["url"]}) on Polymarket US** · {pm["pnl"]} all-time', readme)
+        self.assertEqual(readme.count("polymarket:start"), 1)
         # Hand-written parts survive.
         self.assertIn("### Summer 2026 at the SkAI Institute", readme)
         self.assertIn("<!-- activity:start -->", readme)
