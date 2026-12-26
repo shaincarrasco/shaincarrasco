@@ -20,7 +20,7 @@ I built a single score for how good a night of telescope observing was, so an AI
 | Project | What it is |
 | --- | --- |
 | **[Climb Intel](https://climbintel.com)** · [case study](https://shaincarrasco.github.io/projects/climb-intel/) | Grades Kilter Board routes and predicts how hard a climb will feel for your body. Video coaching from phone clips. 72.8% of held-out climbs graded within one V-grade. |
-| **[D1 Hoops](https://shaincarrasco.github.io/D1-Basketball-Analytics/)** · [case study](https://shaincarrasco.github.io/projects/d1-hoops/) · [code](https://github.com/shaincarrasco/D1-Basketball-Analytics) | Power ratings and game predictions for all 365 D-I basketball teams, graded in public every day. The same chart engine runs tennis, soccer and football. 78.3% of 568 out-of-sample game picks right this season (walk-forward backtest). |
+| **[D1 Hoops](https://shaincarrasco.github.io/Sports-Analytics/d1-hoops/)** · [case study](https://shaincarrasco.github.io/projects/d1-hoops/) · [code](https://github.com/shaincarrasco/Sports-Analytics) | Power ratings and game predictions for all 365 D-I basketball teams, graded in public every day. Sister sites cover pro tennis and the NFL. 74.8% of 2,150 out-of-sample game picks right this season (walk-forward backtest). |
 | **[Upset](https://shaincarrasco.github.io/matchup/)** · [case study](https://shaincarrasco.github.io/projects/upset/) · [code](https://github.com/shaincarrasco/matchup) | Every fantasy matchup in your league as a live win probability, priced 1¢ to 99¢. Play coins only. |
 | **[WildAtlas](https://wildatlas-three.vercel.app)** · [case study](https://shaincarrasco.github.io/projects/wildatlas/) | A 3D globe of life on Earth: biomes, species, and findings mined from research papers. Record what you see. |
 | **[LipRead](https://shaincarrasco.github.io/lipread/)** · [case study](https://shaincarrasco.github.io/projects/lipread/) · [code](https://github.com/shaincarrasco/lipread) | Read the lips in a sports clip, on your phone, with nothing uploaded. |
@@ -30,6 +30,12 @@ I built a single score for how good a night of telescope observing was, so an AI
 <!-- work:end -->
 
 Private repositories show the product and the measurements on the site; ask me for the code. This table and the banner are generated from the site, so they stay in step with it.
+
+### On Polymarket
+
+<!-- polymarket:start -->
+**[@chic](https://polymarket.us/profile/@chic) on Polymarket US** · +$2.5K all-time · $25.9K traded · +$1,360.76 in the last 7 days · 4 open positions. [Chart](https://shaincarrasco.github.io/now/#polymarket), updated Dec 26, 2026.
+<!-- polymarket:end -->
 
 ### This year
 

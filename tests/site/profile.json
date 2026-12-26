@@ -25,10 +25,10 @@
     {
       "id": "d1-hoops",
       "title": "D1 Hoops",
-      "href": "https://shaincarrasco.github.io/D1-Basketball-Analytics/",
+      "href": "https://shaincarrasco.github.io/Sports-Analytics/d1-hoops/",
       "caseStudy": "https://shaincarrasco.github.io/projects/d1-hoops/",
-      "code": "https://github.com/shaincarrasco/D1-Basketball-Analytics",
-      "line": "Power ratings and game predictions for all 365 D-I basketball teams, graded in public every day. The same chart engine runs tennis, soccer and football. 78.3% of 568 out-of-sample game picks right this season (walk-forward backtest)."
+      "code": "https://github.com/shaincarrasco/Sports-Analytics",
+      "line": "Power ratings and game predictions for all 365 D-I basketball teams, graded in public every day. Sister sites cover pro tennis and the NFL. 74.8% of 2,150 out-of-sample game picks right this season (walk-forward backtest)."
     },
     {
       "id": "upset",
@@ -78,5 +78,15 @@
       "code": null,
       "line": "Dependency-free tools: vault search for my agents, a secret scanner, a scheduler for a laptop that sleeps. 139 of 139 planted secrets found, 0 false alarms."
     }
-  ]
+  ],
+  "polymarket": {
+    "url": "https://polymarket.us/profile/@chic",
+    "username": "chic",
+    "asOf": "2026-12-26T13:21:24.734Z",
+    "pnl": "+$2.5K",
+    "volume": "$25.9K",
+    "week": "+$1,360.76",
+    "openPositions": 4,
+    "page": "https://shaincarrasco.github.io/now/#polymarket"
+  }
 }
